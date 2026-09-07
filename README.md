@@ -30,9 +30,7 @@ two years — it wasn't. Treat the contents as **agent-assisted reverse engineer
 where practical. Anything you intend to rely on (addresses, register values, flashing steps)
 should be double-checked against the actual dumps / real hardware before you trust it.
 
-> **Language:** English is the primary layer. The project was written in Russian originally, and
-> [`ru/`](ru/) keeps those notes verbatim — active docs mirror the primary tree, superseded
-> material sits in [`ru/archive/`](ru/archive/).
+> **Language:** You can find Russian version of all docs at [`ru/`](ru/).
 
 ---
 
@@ -171,7 +169,7 @@ tools/
 dist/                  dumps, firmware images, flashers — see dist/FLASHERS.md
 server/                HA/MQTT glue, sniffers, scraper (telemetry)
 hardware/              signal-map, SWD/ESP wiring diagrams
-ru/                    Russian originals (verbatim); ru/archive/ = historical / superseded
+ru/                    Russian lang docs; ru/archive/ = historical / superseded
 ```
 
 ## Historical: the "ESP32 brain-transplant" approach
